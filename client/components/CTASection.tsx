@@ -6,10 +6,10 @@ export const CTASection = ({ id, onOpenModal }: { id?: string; onOpenModal?: () 
       <div className="container mx-auto">
         <div className="text-center mb-8 sm:mb-12 md:mb-16 space-y-3 sm:space-y-4">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#110816] tracking-tight">
-            Ready to Get Your Free Demo Website?
+            Ready to Build Your Mobile App?
           </h2>
           <p className="text-lg sm:text-xl md:text-2xl text-brand-purple font-semibold">
-            See exactly what your website will look like before you decide to buy.
+            Let's transform your idea into a market-ready app. Explore our plans today.
           </p>
           <div className="pt-2 sm:pt-3 md:pt-4">
             <Button
@@ -17,7 +17,7 @@ export const CTASection = ({ id, onOpenModal }: { id?: string; onOpenModal?: () 
               size="lg"
               className="bg-brand-purple hover:bg-brand-purple-dark text-white rounded-md px-6 sm:px-8 md:px-10 py-3 sm:py-4 md:py-6 text-sm sm:text-base md:text-lg font-bold transition-all hover:scale-105 shadow-lg shadow-brand-purple/20 cursor-pointer"
             >
-              Get Your Free Demo Now
+              View Our Pricing
             </Button>
           </div>
         </div>

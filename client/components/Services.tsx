@@ -1,30 +1,30 @@
-import { Palette, Pencil, Film, Smartphone, Sparkles } from "lucide-react";
+import { Smartphone, Zap, Shield, Rocket, Users } from "lucide-react";
 
 const services = [
   {
-    icon: Pencil,
-    title: "Web Design",
-    description: "Beautiful and responsive websites tailored to your brand",
-  },
-  {
-    icon: Palette,
-    title: "Graphic Design",
-    description: "Creative visual designs for your brand identity",
-  },
-  {
-    icon: Film,
-    title: "Video Editing",
-    description: "Professional video editing and production services",
-  },
-  {
     icon: Smartphone,
-    title: "App Design",
-    description: "User-friendly mobile and web app design",
+    title: "iOS Development",
+    description: "Native iOS apps built with Swift for maximum performance",
   },
   {
-    icon: Sparkles,
-    title: "Animation",
-    description: "Engaging animations and motion graphics",
+    icon: Rocket,
+    title: "Android Development",
+    description: "Robust Android apps optimized for all devices and screens",
+  },
+  {
+    icon: Zap,
+    title: "Cross-Platform",
+    description: "React Native apps that work seamlessly on both platforms",
+  },
+  {
+    icon: Shield,
+    title: "App Security",
+    description: "Enterprise-grade security and data protection",
+  },
+  {
+    icon: Users,
+    title: "User Experience",
+    description: "Intuitive design that keeps users coming back",
   },
 ];
 
@@ -38,7 +38,7 @@ export const Services = ({ id, onOpenModal }: { id?: string; onOpenModal?: () =>
             Our Services
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            We provide a comprehensive range of digital services to help your business succeed online
+            Complete mobile app development expertise from concept to App Store launch
           </p>
         </div>
 
