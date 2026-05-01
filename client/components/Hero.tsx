@@ -22,22 +22,22 @@ export const Hero = ({ onOpenModal }: { onOpenModal: () => void }) => {
           className="text-left"
         >
           <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black leading-[1.1] mb-6 sm:mb-8 md:mb-12 uppercase tracking-tighter">
-            <div className="block text-white">GET YOUR</div>
+            <div className="block text-white">TURN YOUR IDEA</div>
             <div className="flex items-baseline gap-x-3 flex-wrap">
-              <span className="text-black">FREE DEMO</span>
-              <span className="text-white">WEBSITE</span>
+              <span className="text-black">INTO A MOBILE</span>
+              <span className="text-white">APP</span>
             </div>
-            <div className="block text-black">RISK-FREE TODAY</div>
+            <div className="block text-black">THAT SCALES</div>
           </h1>
           <p className="text-base sm:text-lg md:text-xl text-black/70 mb-6 sm:mb-8 md:mb-10 max-w-lg font-medium tracking-tight">
-            We'll build you a professional website for free. You only pay if you love it. No credit card, no commitment, no risk.
+            We build iOS and Android apps that users love. From concept to launch, we handle everything with proven expertise.
           </p>
           <Button
             onClick={onOpenModal}
             size="lg"
             className="bg-gradient-to-r from-[#6b21a8] to-[#4c1d95] hover:from-[#7c3aed] hover:to-[#5b21b6] text-white rounded-[12px] px-6 py-3 sm:px-8 sm:py-4 md:px-12 md:py-8 text-sm sm:text-base md:text-xl font-bold transition-all hover:scale-105 shadow-[0_10px_30px_rgba(107,33,168,0.4)] border-none cursor-pointer"
           >
-            Get Free Demo
+            View Our Plans
           </Button>
         </motion.div>
 

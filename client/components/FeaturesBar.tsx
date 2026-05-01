@@ -1,11 +1,11 @@
-import { Layout, Code, Search, Server, Mail } from "lucide-react";
+import { Smartphone, Code, Rocket, BarChart3, Shield } from "lucide-react";
 
 const features = [
-  { icon: Layout, label: "Website Design" },
-  { icon: Code, label: "Development" },
-  { icon: Search, label: "SEO Setup" },
-  { icon: Server, label: "Hosting" },
-  { icon: Mail, label: "Email Setup" },
+  { icon: Smartphone, label: "iOS & Android" },
+  { icon: Code, label: "Native & Cross-Platform" },
+  { icon: Rocket, label: "App Store Ready" },
+  { icon: BarChart3, label: "Analytics" },
+  { icon: Shield, label: "Secure & Scalable" },
 ];
 
 export const FeaturesBar = ({ onOpenModal }: { onOpenModal?: () => void }) => {
@@ -22,7 +22,7 @@ export const FeaturesBar = ({ onOpenModal }: { onOpenModal?: () => void }) => {
 
       <div className="container mx-auto relative z-10">
         <h2 className="text-center text-white text-base sm:text-lg md:text-2xl font-bold mb-6 sm:mb-8 md:mb-12 uppercase tracking-[0.2em] opacity-90 drop-shadow-sm">
-          Everything You Need To Launch Online
+          Everything You Need To Launch Your App
         </h2>
         <div className="grid grid-cols-2 md:grid-cols-5 gap-4 sm:gap-6 md:gap-8 items-center justify-items-center">
           {features.map((feature, index) => (

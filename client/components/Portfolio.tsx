@@ -4,21 +4,21 @@ import { ProjectModal } from "./ProjectModal";
 
 const projects = [
   {
-    title: "Mobile Audio Solutions",
+    title: "TrackFlow",
     image: "https://cdn.builder.io/api/v1/image/assets%2F047d1840961a481cb83b4782a1b2b517%2F844fd107fd18488e9833d70d04af0260?format=webp&width=800&height=1200",
-    label: "Professional Audio Installation",
+    label: "iOS Fitness Tracking App",
     url: "https://mobile-audio-solutions.vercel.app/"
   },
   {
-    title: "Mindstrive Wellness",
+    title: "MindEase",
     image: "https://cdn.builder.io/api/v1/image/assets%2F047d1840961a481cb83b4782a1b2b517%2F796182aa49dc4f7b898b8a4dec04e521?format=webp&width=800&height=1200",
-    label: "Mental Health Wellness Clinic",
+    label: "Mental Health & Wellness App",
     url: "https://mindstrivewellness.com/"
   },
   {
-    title: "Nedzpur Production",
+    title: "OrderHub",
     image: "https://cdn.builder.io/api/v1/image/assets%2F047d1840961a481cb83b4782a1b2b517%2F1f2c70a5366147aeb3f3edd141a4aa6f?format=webp&width=800&height=1200",
-    label: "Full-Stack IT Services",
+    label: "Restaurant Management App",
     url: "https://www.nedzpurproduction.com/"
   }
 ];
@@ -31,7 +31,7 @@ export const Portfolio = ({ id }: { id?: string }) => {
       <section id={id} className="py-12 sm:py-16 md:py-24 px-4 bg-white">
       <div className="container mx-auto">
         <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#110816] text-center mb-8 sm:mb-12 md:mb-16 tracking-tight">
-          Real Projects. Real Businesses.
+          Apps That Scale. Companies That Grow.
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 md:gap-12">
           {projects.map((project, index) => (

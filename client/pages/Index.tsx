@@ -46,7 +46,7 @@ const Navbar = ({ onOpenModal }: { onOpenModal: () => void }) => {
             onClick={onOpenModal}
             className="bg-brand-purple hover:bg-brand-purple-dark text-white font-bold rounded-md cursor-pointer"
           >
-            Get Free Demo
+            View Pricing
           </Button>
         </div>
 
@@ -81,7 +81,7 @@ const Navbar = ({ onOpenModal }: { onOpenModal: () => void }) => {
               }}
               className="w-full bg-brand-purple hover:bg-brand-purple-dark text-white font-bold rounded-md cursor-pointer"
             >
-              Get Free Demo
+              View Pricing
             </Button>
           </div>
         </div>
@@ -101,17 +101,17 @@ const Footer = () => {
             className="h-6 sm:h-8 md:h-10 w-auto object-contain"
           />
           <p className="text-white/50 text-xs sm:text-sm leading-relaxed max-w-xs">
-            We build high-converting websites for startups, clinics, and agencies that want to grow their business online.
+            We build stunning iOS and Android apps for startups and businesses that want to scale their digital presence.
           </p>
         </div>
 
         <div>
           <h4 className="text-white font-bold mb-4 sm:mb-6 text-sm sm:text-base">Services</h4>
           <ul className="space-y-3 sm:space-y-4 text-white/50 text-xs sm:text-sm">
-            <li><a href="#" className="hover:text-brand-purple-light transition-colors">Website Design</a></li>
-            <li><a href="#" className="hover:text-brand-purple-light transition-colors">Development</a></li>
-            <li><a href="#" className="hover:text-brand-purple-light transition-colors">SEO Setup</a></li>
-            <li><a href="#" className="hover:text-brand-purple-light transition-colors">Hosting</a></li>
+            <li><a href="#" className="hover:text-brand-purple-light transition-colors">iOS Development</a></li>
+            <li><a href="#" className="hover:text-brand-purple-light transition-colors">Android Development</a></li>
+            <li><a href="#" className="hover:text-brand-purple-light transition-colors">Cross-Platform</a></li>
+            <li><a href="#" className="hover:text-brand-purple-light transition-colors">App Design</a></li>
           </ul>
         </div>
 
